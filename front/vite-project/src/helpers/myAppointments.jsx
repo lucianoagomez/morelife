@@ -1,0 +1,30 @@
+const myAppointments = [
+    {   id: 1,
+        date: '2024-07-01',
+        time: '10:00 AM',
+        status: 'Active',
+    },
+    {   id: 2,
+        date: '2024-07-05',
+        time: '02:00 PM',
+        status: 'Active',
+    },
+    {   id: 3,
+        date: '2024-07-10',
+        time: '11:30 AM',
+        status: 'Active',
+    },
+    {   id: 4,
+        date: '2024-07-15',
+        time: '09:00 AM',
+        status: 'Cancelled',
+    },
+
+    {   id: 5,
+        date: '2024-07-20',
+        time: '03:00 PM',
+        status: 'cancelled',
+    },
+];
+
+export default myAppointments;    

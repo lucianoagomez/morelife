@@ -1,0 +1,164 @@
+.container {
+    width: 100%;
+}
+
+.hero {
+    height: 80vh;
+    background-image: linear-gradient(rgba(0, 45, 85, 0.6), rgba(0, 45, 85, 0.6)), 
+                      url('../../src/assets/sanatorio\ 2026.img.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.heroContent h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+.heroContent p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.heroButtons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.btnPrimary {
+    background-color: #00cc99;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(0, 204, 153, 0.4);
+}
+
+.btnPrimary:hover {
+    background-color: #00b386;
+    transform: scale(1.05);
+}
+
+.btnSecondary {
+    background-color: transparent;
+    color: white;
+    padding: 15px 30px;
+    border: 2px solid white;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btnSecondary:hover {
+    background-color: white;
+    color: #002d55;
+}
+
+/* Accesos Rápidos */
+.quickAccess {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: -50px; /* Sube las tarjetas sobre el hero */
+    padding: 0 20px;
+    flex-wrap: wrap;
+}
+
+.accessCard {
+    background: white;
+    padding: 25px;
+    width: 250px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    cursor: pointer;
+    border-top: 5px solid #002d55;
+    transition: 0.3s;
+}
+
+.accessCard:hover {
+    transform: translateY(-5px);
+}
+
+.accessCardInfo {
+    background: white;
+    padding: 25px;
+    width: 250px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border-top: 5px solid #002d55;
+}
+
+.accessIcon {
+    font-size: 2rem;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.accessCard h3 {
+    color: #002d55;
+    margin-bottom: 5px;
+}
+
+.accessCard p {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.features {
+    padding: 80px 20px;
+    text-align: center;
+    background-color: white;
+}
+
+.features h2 {
+    color: #002d55;
+    margin-bottom: 40px;
+    font-size: 2rem;
+}
+
+.featuresGrid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.featureItem {
+    flex: 1;
+    min-width: 250px;
+    padding: 20px;
+}
+
+.featureIcon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.featureItem h4 {
+    color: #00cc99;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.featureItem p {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}

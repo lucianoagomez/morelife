@@ -1,0 +1,134 @@
+.registerContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  padding: 20px;
+  background-color: #f8f9fa;
+}
+
+.registerCard {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
+  border-top: 5px solid #003049;
+}
+
+.registerCard h2 {
+  color: #003049;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.registerCard p {
+  text-align: center;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.inputGroup label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.inputGroup input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+/* WRAPPER PARA INPUT DE CONTRASEÑA */
+.passwordWrapper {
+  position: relative;
+}
+
+.passwordInput {
+  width: 100%;
+  padding-right: 90px; /* espacio para el botón mostrar */
+}
+
+/* ESTILOS DE ERROR */
+.inputError {
+  border-color: #e63946 !important;
+  background-color: #fff5f5;
+}
+
+.errorMsg {
+  color: #e63946;
+  font-size: 0.8rem;
+  margin-top: 4px;
+  font-weight: 500;
+}
+
+.btnSubmit {
+  margin-top: 10px;
+  padding: 15px;
+  background: linear-gradient(135deg, #0950c3, #002856);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.btnSubmit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px #e3ff64
+}
+
+.btnSubmit:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.eyeButton {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #9ea9b3;
+  font-size: 0.75rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 6px 8px;
+  border-radius: 6px;
+}
+
+.loginLink {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.loginLink a {
+  color: #002856;
+  font-weight: bold;
+  text-decoration: none;
+}

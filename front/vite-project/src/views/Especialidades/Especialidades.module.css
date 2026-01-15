@@ -1,0 +1,71 @@
+.container {
+    padding-bottom: 80px;
+    background-color: #f4f7f6; /* Un gris muy claro para diferenciar del blanco */
+}
+
+.header {
+    background-color: #002d55;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+    margin-bottom: 40px;
+}
+
+.header h1 { font-size: 2.5rem; }
+
+.grid {
+    display: grid;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    /* Esto crea columnas automáticas según el espacio */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-bottom: 4px solid #00cc99; /* Detalle en verde Morelife */
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.icon {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #002d55;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.btnInfo {
+    background: transparent;
+    border: 1px solid #00cc99;
+    color: #00cc99;
+    padding: 8px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btnInfo:hover {
+    background: #00cc99;
+    color: white;
+}

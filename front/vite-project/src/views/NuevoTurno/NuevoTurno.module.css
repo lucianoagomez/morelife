@@ -1,0 +1,52 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  background-color: #f4f7f6;
+}
+
+.card {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 500px;
+  border-top: 5px solid #003049;
+}
+
+.card h2 { color: #003049; margin-bottom: 10px; }
+
+.inputGroup { margin-bottom: 20px; display: flex; flex-direction: column; }
+
+.inputGroup label { font-weight: bold; margin-bottom: 5px; color: #333; }
+
+.inputGroup input, .inputGroup select, .inputGroup textarea {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.buttons { display: flex; gap: 15px; margin-top: 20px; }
+
+.btnConfirm {
+  flex: 2;
+  background: #00b4d8;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btnCancel {
+  flex: 1;
+  background: #e63946;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}

@@ -1,0 +1,116 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 4rem;
+  background-color: #002856;
+  border-bottom: 2px solid #e3ff64;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* --- SECCIÓN LOGO --- */
+.logoBox {
+  border-left: 4px solid #e3ff64;
+  padding-left: 15px;
+  display: flex;
+  align-items: center;
+  transition: background-color 0.3s ease;
+}
+
+.logoBox:hover {
+  background-color: rgba(227, 255, 100, 0.1);
+}
+
+.logoContainer {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logoImg {
+  height: 50px;
+  width: 50px;
+  background-color: rgba(245, 245, 245, 0.6);
+  border-radius: 50%;
+  padding: 8px;
+  box-shadow: 0 0 15px rgba(227, 255, 100, 0.4);
+  transition: transform 0.3s ease;
+}
+
+.logoImg:hover {
+  transform: scale(1.15);
+}
+
+.brandName {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #e3ff64;
+  letter-spacing: -0.5px;
+  text-transform: uppercase;
+}
+
+.brandLife {
+  font-weight: 400;
+  color: #ffffff;
+  margin-left: 5px;
+}
+
+/* --- SECCIÓN LINKS --- */
+.links {
+  display: flex;
+  align-items: center;
+  gap: 50px; /* Reduje un poco el gap de 80 para que entre 'Especialidades' */
+  list-style: none;
+}
+
+.links a:not(.turnosBtn) {
+  position: relative;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #f5f5f5;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: color 0.3s ease;
+}
+
+/* Efecto combinado: Color + Subrayado */
+.links a:not(.turnosBtn):hover {
+  color: #e3ff64;
+}
+
+.links a:not(.turnosBtn)::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -5px;
+  left: 0;
+  background-color: #e3ff64;
+  transition: width 0.3s ease;
+}
+
+.links a:not(.turnosBtn):hover::after {
+  width: 100%;
+}
+
+/* --- BOTÓN TURNOS (Estilo Oulton) --- */
+.turnosBtn {
+  background-color: #01A787;
+  color: #f5f5f5 !important;
+  padding: 12px 24px;
+  border-radius: 50px;
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  box-shadow: 0 4px 15px rgba(243, 247, 233, 0.919);
+  transition: all 0.3s ease;
+}
+
+.turnosBtn:hover {
+  background-color: #cccccc6f;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(19, 7, 3, 0.936);
+}

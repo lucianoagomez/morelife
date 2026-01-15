@@ -1,0 +1,65 @@
+.appointmentCard {
+    background-color: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); /* Sombra suave */
+    border-left: 5px solid #002d55; /* Borde azul institucional */
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%; /* Ocupa el ancho disponible de la grilla */
+}
+
+.appointmentCard:hover {
+    transform: translateY(-5px); /* Efecto de elevación al pasar el mouse */
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.appointmentHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 5px;
+}
+
+.appointmentHeader h2 {
+    font-size: 1.2rem;
+    color: #002d55;
+    margin: 0;
+}
+
+/* Estilos dinámicos para el estado */
+.activeStatus {
+    background-color: #e6fffa; /* Verde muy claro */
+    color: #00cc99; /* Verde texto */
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    border: 1px solid #b3ffe6;
+}
+
+.inactiveStatus {
+    background-color: #fff1f0; /* Rojo muy claro */
+    color: #ff4d4d; /* Rojo texto */
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    border: 1px solid #ffccc7;
+}
+
+.appointmentDetails {
+    color: #555;
+    font-size: 0.95rem;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.appointmentDetails strong {
+    color: #002d55;
+}

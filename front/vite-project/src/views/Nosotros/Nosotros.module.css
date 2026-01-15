@@ -1,0 +1,76 @@
+.container {
+    padding-bottom: 50px;
+    background-color: #fff;
+}
+
+.hero {
+    background-color: #002d55;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h1 { font-size: 2.5rem; margin-bottom: 10px; }
+
+.content {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.historiaText {
+    text-align: center;
+    margin-bottom: 50px;
+    line-height: 1.8;
+    color: #444;
+}
+
+.comparativa {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 300px;
+    background: #f9f9f9;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* Estilos con las imágenes reales */
+.imagePlaceholderOld, .imagePlaceholderNew {
+    height: 300px; /* Aumentamos un poco el alto para que luzcan las fotos */
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.imagePlaceholderOld {
+    /* Agregamos un degradado para que el texto se lea mejor sobre la foto */
+    background-image: linear-gradient(transparent, rgba(0,0,0,0.7)), 
+                      url('../../assets/sanatorio\ 1980.jpg');
+}
+
+.imagePlaceholderNew {
+    background-image: linear-gradient(transparent, rgba(0,0,0,0.7)), 
+                      url('../../assets/sanatorio\ 2026.jpg');
+}
+
+/* Estilo para la etiqueta del año (el span) */
+.imagePlaceholderOld span, .imagePlaceholderNew span {
+    margin-bottom: 15px;
+    background-color: rgba(0, 45, 85, 0.85); /* El azul de Morelife */
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
