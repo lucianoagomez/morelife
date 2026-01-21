@@ -58,6 +58,7 @@ export const scheduleAppService = async (appData: ScheduleAppDTO): Promise<Appoi
     const newApp = AppointmentModel.create({
         date: appData.date,
         time: appData.time,
+        description: appData.description,
         status: Status.active,
         user: { id: appData.userId }
     });

@@ -101,8 +101,11 @@ function Register() {
               <div className={styles.inputGroup}>
                 <label>DNI</label>
                 <Field 
-                  type="number" 
+                  type="text" 
                   name="nDni" 
+                  placeholder="Ej: 30256894"
+                  maxLength="8"           // Evita que escriban más de 8 caracteres
+                  inputMode="numeric"     // En celulares abre el teclado numérico
                   className={errors.nDni && touched.nDni ? styles.inputError : ''} 
                 />
                 <ErrorMessage name="nDni" component="div" className={styles.errorMsg} />

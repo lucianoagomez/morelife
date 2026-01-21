@@ -10,6 +10,7 @@ function MisTurnos() {
   const [turnos, setTurnos] = useState([]);
   const [loading, setLoading] = useState(true);
   const { user, logoutUser, cancelAppointment } = useContext(UsersContext);
+  const [filtro, setFiltro] = useState('todos');
   const navigate = useNavigate();
   
   
@@ -97,35 +98,76 @@ function MisTurnos() {
     return new Date(y, m - 1, d).toLocaleDateString('es-AR');
   };
 
+const turnosFiltrados = turnos.filter(t => {
+  if (filtro === 'todos') return true;
+  return t.status === filtro;
+});
+
   return (
     <div className={styles.container}>
-      <div className={styles.header}>
-        <h1>Mis Turnos</h1>
-        <p>Bienvenido, <strong>{user?.name}</strong>.</p>
-        <div className={styles.headerActions}>
-          <Link to="/nuevo-turno" className={styles.btnAgendar}>+ Agendar Nuevo Turno</Link>
-          <button onClick={handleLogout} className={styles.btnLogout}>Cerrar Sesión</button>
-        </div>
-      </div>
+      <div className={styles.heroSection}>
+        <h1>Bienvenido, <strong>{user?.name}</strong>.</h1>
+        <h2>Mis Turnos</h2>
+          <div className={styles.navbarInternal}>
+    {/* Grupo Izquierdo: Filtros */}
+    <div className={styles.filterGroup}>
+      <button 
+        className={filtro === 'todos' ? styles.activeFilter : styles.filterBtn} 
+        onClick={() => setFiltro('todos')}
+      >
+        Todos
+      </button>
+      <button 
+        className={filtro === 'active' ? styles.activeFilter : styles.filterBtn} 
+        onClick={() => setFiltro('active')}
+      >
+        Activos
+      </button>
+      <button 
+        className={filtro === 'cancelled' ? styles.activeFilter : styles.filterBtn} 
+        onClick={() => setFiltro('cancelled')}
+      >
+        Cancelados
+      </button>
+    </div>
+
+    {/* Grupo Derecho: Acciones */}
+    <div className={styles.actionGroup}>
+      <Link to="/nuevo-turno" className={styles.btnAgendar}>+ Agendar Nuevo Turno</Link>
+      <button onClick={handleLogout} className={styles.btnLogout}>Cerrar Sesión</button>
+    </div>
+  </div>
+</div>
+
+  
 
       <div className={styles.grid}>
         {loading ? (
           <p className={styles.empty}>Cargando turnos...</p>
-        ) : turnos.length === 0 ? (
-          <p className={styles.empty}>No tienes turnos agendados aún.</p>
+        ) : turnosFiltrados.length === 0 ? (
+          <p className={styles.empty}>No hay turnos para mostrar en esta categoría.</p>
         ) : (
-          turnos.map(t => (
-            <div key={t.id} className={`${styles.card} ${t.status === 'cancelled' ? styles.cancelled : ''}`}>
-              <h3>{t.specialty || t.description || "Consulta Médica"}</h3>
-              <p><strong>Fecha:</strong> {formatDate(t.date)}</p>
-              <p><strong>Hora:</strong> {t.time} hs</p>
-              <span className={t.status === 'active' ? styles.statusActive : styles.statusInactive}>
-                {t.status === 'active' ? '● ACTIVO' : '● CANCELADO'}
-              </span>
-              {t.status === 'active' && (
-                <button onClick={() => handleCancel(t.id)} className={styles.cancelBtn}>Cancelar</button>
-              )}
-            </div>
+          turnosFiltrados.map(t => (
+            <div key={t.id} className={`${styles.card} ${t.status === 'active' ? styles.active : styles.cancelled}`}>
+  
+        {/* Probamos con specialty o description según lo que devuelva tu API */}
+        <h3>{t.specialty || t.description || "Consulta Médica"}</h3>
+  
+        <div className={styles.info}>
+          <p><strong>Fecha:</strong> {formatDate(t.date)}</p>
+         <p><strong>Hora:</strong> {t.time} hs</p>
+        </div>
+
+         <span className={t.status === 'active' ? styles.statusActive : styles.statusInactive}>
+        {t.status === 'active' ? '● ACTIVO' : '● CANCELADO'}
+        </span>
+
+        {t.status === 'active' && (
+        <button onClick={() => handleCancel(t.id)} className={styles.cancelBtn}>
+        Cancelar Turno
+        </button>
+        )}
+      </div>
           ))
         )}
       </div>

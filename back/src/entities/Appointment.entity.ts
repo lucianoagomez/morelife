@@ -17,6 +17,9 @@ export class Appointment {
     @Column({ type: "varchar", length: 10, nullable: false })
     time: string;
 
+    @Column({ type: "varchar", length: 100, nullable: false })
+    description: string;
+
     // ✅ Usamos el Enum 'Status' que nos proporcionaste
     @Column({ 
         type: "enum",

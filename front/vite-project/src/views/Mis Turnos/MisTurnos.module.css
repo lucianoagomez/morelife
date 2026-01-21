@@ -189,3 +189,203 @@
   color: #991b1b;
   border: 1px solid #ef4444;
 }
+
+
+.filterContainer {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0 30px 0;
+}
+
+/* El grupo de botones parece una sola barra redondeada */
+.filterGroup {
+  background-color: #f1f3f5; /* Un gris muy suave de fondo */
+  padding: 5px;
+  border-radius: 50px;
+  display: flex;
+  gap: 5px;
+
+}
+
+.filterBtn {
+  padding: 10px 25px;
+  border: none;
+  background: transparent;
+  color: #666;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+/* El botón activo resalta con el cian de tu logo/portal */
+.activeFilter {
+  padding: 10px 25px;
+  border: none;
+  background-color: #00bcd4; /* El cian que usas en el botón 'Portal de Turnos' */
+  color: white;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 600;
+  
+}
+
+.filterBtn:hover {
+  color: #003049;
+ 
+}
+
+
+
+.heroSection {
+  background-color: #003049; /* El azul oscuro de tu banner */
+  color: white;
+  padding: 40px 20px;
+  border-radius: 15px;
+  text-align: center;
+  margin-bottom: 40px;
+  box-shadow: 0 5px 5px #e3ff64;
+}
+
+.controlsWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+/* Grupo de filtros con fondo sutil sobre el azul */
+.filterGroup {
+  background-color: rgba(122, 220, 23, 0.1); /* Blanco transparente */
+  padding: 6px;
+  border-radius: 50px;
+  display: flex;
+  gap: 5px;
+}
+
+.filterBtn {
+  padding: 10px 20px;
+  border: none;
+  color: rgb(243, 236, 236);
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.activeFilter {
+  padding: 10px 20px;
+  border: none;
+  background-color: #00bcd4; /* Cian brillante */
+  border-radius: 50px;
+  font-weight: 600;
+ 
+}
+
+/* Botones de acción inferiores */
+.actionButtons {
+  display: flex;
+  gap: 15px;
+}
+
+.btnAgendar {
+  background-color: #00bcd4;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.2s;
+}
+
+.btnLogout {
+  background-color: #e63946; /* El rojo que ya tenías */
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btnAgendar:hover, .btnLogout:hover {
+  transform: translateY(-2px);
+  
+}
+
+.heroSection {
+  background-color: #003049; /* Azul muy oscuro */
+  color: white;
+  padding: 40px 30px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+}
+
+/* Contenedor que separa filtros a la izquierda y botones a la derecha */
+.navbarInternal {
+  display: flex;
+  justify-content: space-between; /* LA CLAVE: separa los extremos */
+  align-items: center;
+  margin-top: 35px;
+  width: 100%;
+}
+
+.filterGroup {
+  display: flex;
+  gap: 10px;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.filterBtn {
+  background: none;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: white;
+  padding: 8px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s; /* Sin sombras, solo cambio de color */
+}
+
+/* Estilo sólido para el filtro activo: Contraste total */
+.activeFilter {
+  background-color: #00bcd4; /* Cian sólido */
+  border: 1px solid #00bcd4;
+  color: #003049; /* Texto oscuro para que resalte sobre el cian */
+  padding: 8px 18px;
+  border-radius: 5px;
+  font-weight: 700;
+}
+
+/* Botones de acción (Derecha) */
+.actionGroup {
+  display: flex;
+  gap: 15px;
+}
+
+.btnAgendar {
+  background-color: #00bcd4;
+  color: #003049;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.btnLogout {
+  background-color: #ff4d4d; /* Rojo sólido brillante */
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Hover simple para no perder contraste */
+.filterBtn:hover {
+  background-color: rgba(255, 255, 255, 0.952);
+}
+

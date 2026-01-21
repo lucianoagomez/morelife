@@ -28,8 +28,14 @@ export const ValidateRegister = (values) => {
         if (edad > 100) errors.birthdate = 'Fecha de nacimiento inválida';
     }
 
-    // Validación DNI
-    if (!values.nDni) errors.nDni = 'El DNI es obligatorio';
+   // Validación DNI (Actualizado)
+if (!values.nDni) {
+    errors.nDni = 'El DNI es obligatorio';
+} else if (!/^\d+$/.test(values.nDni)) {
+    errors.nDni = 'El DNI solo debe contener números';
+} else if (values.nDni.length < 7 || values.nDni.length > 8) {
+    errors.nDni = 'El DNI debe tener entre 7 y 8 dígitos';
+}
 
     // Validación Usuario
     if (!values.username) errors.username = 'El nombre de usuario es obligatorio';
